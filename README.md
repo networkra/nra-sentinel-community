@@ -50,6 +50,8 @@ Diferente de listas públicas estáticas que acumulam registros obsoletos e ruí
 
 | Player / Fonte | Módulo | Função Tática |
 | :--- | :--- | :--- |
+| **CISA KEV** | Sentinel | Monitoramento diário de vulnerabilidades ativamente exploradas e campanhas de Ransomware. |
+| **FortiGuard PSIRT** | Sentinel | Coleta direta de IoCs em *advisories* Fortinet (com detecção de updates na timeline) e injeção *Pinned*. |
 | **VirusTotal** | Sentinel | Auditoria multi-engine de reputação para confirmação de ameaças ativas. |
 | **AlienVault (LevelBlue)** | Sentinel | Inteligência estratégica sobre campanhas de Ransomware e 0-days. |
 | **MalwareBazaar** | Sentinel | Assinaturas de arquivos (Hashes) validadas pela comunidade. |
