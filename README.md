@@ -31,6 +31,13 @@ O ecossistema automatiza a coleta de telemetria global, sanitiza os dados brutos
 - 🎯 **NRA Sentinel (Sniper):** Motor tático desenhado para mitigação de **0-days, Botnets, Malware e Ransomware**. Automatiza a coleta de Threat Intel Global, sanitiza dados brutos e os entrega limpos ao seu *External Resource*. Opera sob rígida Tripla Validação: **Safelist DNS**, Score de Reputação **(AbuseIPDB)** e **(urlscan.io)**, entregues em **Tiers escaláveis (FIFO)** para evitar esgotamento de memória RAM (*Conserve Mode*).
 - 🌐 **NRA OSINT EDL:** Defesa ativa fundamentada em bases OSINT Globais. Extração, sumarização CIDR e distribuição oficial de players como **Spamhaus DROP, Firehol e CISA**. Mitigação autônoma de **Scanners Massivos** (Shodan, Censys, Modat, Cortex Xpanse...), **IPs Maliciosos** (Botnet-C&C, Phishing...) e **Agentes de IA**, blindada por um Circuit Breaker limitador de 150.000 IoCs.
 
+#### 🚨 CISA KEV & FortiGuard PSIRT
+Evoluímos nosso Threat Intelligence para entregar respostas ainda mais rápidas contra **0-days e campanhas ativas**:
+
+- **`>_` Varredura Diária:** Novo módulo isolado monitorando **CISA KEV** e **FortiGuard PSIRT** (inclusive capturando novos IPs quando um *advisory* é atualizado na timeline).
+- **`>_` Validação + Bloqueio Rápido:** Os IoCs passam pela nossa triagem, são validados e entram na lista **Pinned** com prazo de expiração inteligente.
+- **`>_` Sincronização Automática:** O que é fixado na **Pinned** vai direto para as **EDLs dinâmicas** consumidas pelo FortiGate, oferecendo mais agilidade na proteção contra novos IoCs.
+
 #### 🔬 Engenharia de Curadoria Ativa: Expurgo NXDOMAIN & Check-up VirusTotal
 Diferente de listas públicas estáticas que acumulam registros obsoletos e ruído na memória do equipamento, o ecossistema **NetworkRA** executa um pipeline contínuo de higienização e validação cruzada antes de publicar qualquer indicador na borda:
 
